@@ -36,7 +36,18 @@
 # Upload conan packages to NaoDevils repo
 
 * before doing this: ask Arne or Aaron
+* make changes to the existing recipe or create a new one and test that compilation on Windows and Linux works
+* clean up the recipe directory (remove build folders, etc)
+* commit and push the changes to the recipe
+* cd to the recipe directory
 * run "conan export . naodevils/stable"
-* run "conan upload <packagename>/<version>@naodevils/stable --all -r naodevils#
+* run "conan upload <packagename>/<version>@naodevils/stable --all -r naodevils
 * (note: you need to know username / password to do so)
-* Build the conan recipe locally (see above)
+* this will upload the recipe
+* Optionally: upload binary packages for Windows / Linux:
+* Build the conan recipe locally for Windows (see above)
+* cd to the recipe directory
+* run "conan upload <packagename>/<version>@naodevils/stable --all -r naodevils
+* Build the conan recipe locally for Linux (see above)
+* cd to the recipe directory
+* run "conan upload <packagename>/<version>@naodevils/stable --all -r naodevils
