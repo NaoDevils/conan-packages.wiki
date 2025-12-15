@@ -26,14 +26,14 @@ sources:
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (at least the Windows part of it)
 * open a "x64 Native Tools Command Promt for VS 2022" Shell from the Start Menu
 * cd to the recipes directory
-* run ```conan create . <version>@naodevils/stable```
+* run ```conan create . <version>@_/_```
 
 # Build conan packages under Linux
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (the full installation)
 * open a linux shell
 * cd to the recipes directory
 * note: You must not reuse the directory used for building the windows version - copy the recipe files to a separate directory
-* run ```conan create . <version>@naodevils/stable```
+* run ```conan create . <version>@_/_```
 
 # Upload conan packages to NaoDevils repo
 
@@ -42,14 +42,14 @@ sources:
 * clean up the recipe directory (remove build folders, etc)
 * commit and push the changes to the recipe
 * cd to the recipe directory
-* run ```conan export . naodevils/stable```
-* run ```conan upload <packagename>/<version>@naodevils/stable --all -r naodevils```
+* run ```conan export . _/_```
+* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
 * (note: you need to know username / password to do so)
 * this will upload the recipe
 * Optionally: upload binary packages for Windows / Linux:
 * Build the conan recipe locally for Windows (see above)
 * cd to the recipe directory
-* run ```conan upload <packagename>/<version>@naodevils/stable --all -r naodevils```
+* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
 * Build the conan recipe locally for Linux (see above)
 * cd to the recipe directory
-* run ```conan upload <packagename>/<version>@naodevils/stable --all -r naodevils```
+* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
