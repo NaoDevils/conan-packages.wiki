@@ -21,14 +21,27 @@ sources:
     sha256: c741dbf49bfc468ce2964824e5bc3f906ea956b1ae3594c50d351c383f03c413
 ```
 
-# Build conan packages under Windows
-
+# Build Conan packages locally for Windows
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (at least the Windows part of it)
+* Check your conan profile (should be in ```C:\Users\<username>\.conan\profiles\default```) to be like this:
+```
+[settings]
+os=Windows
+os_build=Windows
+arch=x86_64
+arch_build=x86_64
+build_type=Release
+....
+[options]
+[build_requires]
+[env]
+```
 * open a "x64 Native Tools Command Promt for VS 2022" Shell from the Start Menu
 * cd to the recipe directory (example: conan-packages/ode)
 * run ```conan create . <version>@_/_```
 
-# Build conan packages under Linux
+# Build Conan packages locally for Linux
+
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (the full installation)
 * open a linux shell
 * cd to the recipe directory (example: conan-packages/ode)
