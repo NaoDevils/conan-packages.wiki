@@ -92,14 +92,14 @@ build_type=Release
 * clean up the recipe directory (remove build folders, etc)
 * commit and push the changes to the recipe
 * cd to the recipe directory
-* run ```conan export . _/_```
-* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
+* run ```conan export . <packagename>/<version>@/```
+* run ```conan upload -r naodevils --all <packagename>/<version>```
 * (note: you need to know username / password to do so)
 * this will upload the recipe
 * Optionally: upload binary packages for Windows / Linux:
 * Build the conan recipe locally for Windows (see above)
 * cd to the recipe directory
-* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
+* run ```conan upload -r naodevils --all <packagename>/<version>@_/_```
 * Build the conan recipe locally for Linux (see above)
 * cd to the recipe directory
-* run ```conan upload <packagename>/<version>@_/_ --all -r naodevils```
+* run ```conan upload -r naodevils --all <packagename>/<version>@_/_```
