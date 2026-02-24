@@ -2,7 +2,7 @@
 # Build Conan packages locally for Windows
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (at least the Windows part of it)
 * Make sure that you have conan version <2.00 installed: ``` pip show conan ```
-  * Otherwise do ``` pip uninstall conan ``` and then ``` pip install "conan==1.*" ```
+    * Otherwise do ``` pip uninstall conan ``` and then ``` pip install "conan==1.*" ```
 * Check your conan profile (should be in ```C:\Users\<username>\.conan\profiles\default```) to be like this:
 ```
 [settings]
