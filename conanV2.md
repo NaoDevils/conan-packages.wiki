@@ -13,8 +13,6 @@ compiler.version=194
 compiler.cppstd=20
 compiler.runtime=dynamic
 build_type=Release
-[conf]
-tools.microsoft:winsdk_version=10.0.22000.0
 ```
 * Hint: when running cmake configuration in Visual Studio, cmake prints the required profile. Example:
 ```
