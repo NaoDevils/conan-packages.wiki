@@ -36,6 +36,7 @@ build_type=Release
 * open a "x64 Native Tools Command Promt for VS 2022" Shell from the Start Menu
 * cd to the recipe directory (example: conan-packages/ode)
 * run ```conan create . --version=<version>```
+* if conan create fails because of missing dependencies you may add "--build=missing"
 
 # Build Conan packages locally for Linux
 
@@ -58,23 +59,19 @@ build_type=Release
 ```
 * cd to the recipe directory (example: conan-packages/ode)
 * note: You must not reuse the directory used for building the windows version - copy the recipe files to a separate directory
-* run ```conan create . <version>@_/_```
+* run ```conan create . --version=<version>```
+* if conan create fails because of missing dependencies you may add "--build=missing"
 
-# Upload conan packages to NaoDevils repo
+# Upload conan packages to RuhrbotDevils repo
 
 * before doing this: ask Arne or Aaron
 * make changes to the existing recipe or create a new one and test that compilation on Windows and Linux works
 * clean up the recipe directory (remove build folders, etc)
 * commit and push the changes to the recipe
 * cd to the recipe directory
-* run ```conan export . <packagename>/<version>@/```
-* run ```conan upload -r naodevils --all <packagename>/<version>```
+* run ```conan upload -r ruhrbotdevils <packagename>/<version>```
 * (note: you need to know username / password to do so)
-* this will upload the recipe
-* Optionally: upload binary packages for Windows / Linux:
-* Build the conan recipe locally for Windows (see above)
-* cd to the recipe directory
-* run ```conan upload -r naodevils --all <packagename>/<version>@_/_```
+* this will upload the recipe and any binary packages that have already been built for that version
 * Build the conan recipe locally for Linux (see above)
 * cd to the recipe directory
-* run ```conan upload -r naodevils --all <packagename>/<version>@_/_```
+* run ```conan upload -r ruhrbotdevils <packagename>/<version>```
