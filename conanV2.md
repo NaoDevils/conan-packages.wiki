@@ -16,22 +16,31 @@ build_type=Release
 ```
 * Hint: when running cmake configuration in Visual Studio, cmake prints the required profile. Example:
 ```
-1> [CMake] Configuration:
+1> [CMake] ======== Input profiles ========
+1> [CMake] Profile host:
 1> [CMake] [settings]
 1> [CMake] arch=x86_64
-1> [CMake] arch_build=x86_64
-1> [CMake] build_type=RelWithDebInfo
-1> [CMake] compiler=Visual Studio
+1> [CMake] build_type=Release
+1> [CMake] compiler=msvc
 1> [CMake] compiler.cppstd=20
-1> [CMake] compiler.runtime=MD
-1> [CMake] compiler.version=17
+1> [CMake] compiler.runtime=dynamic
+1> [CMake] compiler.runtime_type=Release
+1> [CMake] compiler.version=194
 1> [CMake] os=Windows
-1> [CMake] os_build=Windows
-1> [CMake] *:build_type=Release
-1> [CMake] [options]
-1> [CMake] [build_requires]
-1> [CMake] [env]
-```
+1> [CMake] [conf]
+1> [CMake] tools.cmake.cmaketoolchain:generator=Ninja Multi-Config
+1> [CMake] 
+1> [CMake] Profile build:
+1> [CMake] [settings]
+1> [CMake] arch=x86_64
+1> [CMake] build_type=Release
+1> [CMake] compiler=msvc
+1> [CMake] compiler.cppstd=20
+1> [CMake] compiler.runtime=dynamic
+1> [CMake] compiler.runtime_type=Release
+1> [CMake] compiler.version=194
+1> [CMake] os=Windows
+1> [CMake] ```
 * Note: ```*:build_type=Release``` causes cmake to use Release as build type when searching for dependencies 
 * open a "x64 Native Tools Command Promt for VS 2022" Shell from the Start Menu
 * cd to the recipe directory (example: conan-packages/ode)
