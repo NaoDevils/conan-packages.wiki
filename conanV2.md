@@ -6,13 +6,14 @@
 * Check your conan profile (should be in ```C:\Users\<username>\.conan2\profiles\default```) to be like this:
 ```
 [settings]
-os=Windows
 arch=x86_64
+build_type=Release
 compiler=msvc
-compiler.version=194
 compiler.cppstd=20
 compiler.runtime=dynamic
-build_type=Release
+compiler.runtime_type=Release
+compiler.version=194
+os=Windows
 ```
 * Hint: when running cmake configuration in Visual Studio, cmake prints the required profile. Example:
 ```
