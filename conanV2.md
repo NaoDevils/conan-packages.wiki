@@ -52,8 +52,7 @@ os=Windows
 * You need to have set up the NaoDevil framework [setup](https://github.com/NaoDevils/NDevils2015/wiki/setup) (the full installation)
 * open a linux shell
 * check you conan profile (typically in ```~/.conan/profiles/default```) to look like this:
-```
-[settings]
+```[settings]
 os=Linux
 os_build=Linux
 arch=x86_64
@@ -64,8 +63,8 @@ compiler.libcxx=libstdc++
 build_type=Release
 [options]
 [build_requires]
-[env]
-```
+[env]```
+
 * cd to the recipe directory (example: conan-packages/ode)
 * note: You must not reuse the directory used for building the windows version - copy the recipe files to a separate directory
 * run ```conan create . --version=<version>```
