@@ -11,6 +11,7 @@ build_type=Release
 compiler=msvc
 compiler.cppstd=20
 compiler.runtime=dynamic
+compiler.runtime_type=Release
 compiler.version=194
 os=Windows
 ```
